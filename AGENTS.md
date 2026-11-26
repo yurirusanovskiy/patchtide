@@ -16,6 +16,9 @@ standalone release as a cartridge.
 
 ## Upstream sources and hardware references
 
+The [checked Felucca reference builds](docs/reference-firmware.md) identify the
+FM-1 and SMK-37 release inputs and the locally generated packages.
+
 - [Felucca SMK](https://github.com/ChanceTheMaker/felucca-smk) ·
   [Build instructions](https://github.com/ChanceTheMaker/felucca-smk/blob/main/BUILDING.md).
   Start here for SMK-37 Pro board support, panel input, display, audio, and USB.
